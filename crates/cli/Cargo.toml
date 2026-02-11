@@ -1,0 +1,19 @@
+[package]
+name = "wasm-art-cli"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "wasm-art"
+path = "src/main.rs"
+
+[dependencies]
+wasm-art-core = { path = "../core" }
+wasm-art-gray-scott = { path = "../gray-scott" }
+wasm-art-physarum = { path = "../physarum" }
+wasm-art-rose = { path = "../rose" }
+wasm-art-microbe = { path = "../microbe" }
+clap = { version = "4", features = ["derive"] }
+serde_json = "1"
+image = { version = "0.25", default-features = false, features = ["png"] }
+gif = "0.13"

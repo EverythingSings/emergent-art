@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>wasm-art — emergent systems lab</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #0a0a0a;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+        canvas {
+            image-rendering: pixelated;
+            image-rendering: crisp-edges;
+            cursor: crosshair;
+        }
+        .hint {
+            position: fixed;
+            bottom: 16px;
+            font-family: monospace;
+            font-size: 12px;
+            color: #444;
+            letter-spacing: 0.5px;
+            user-select: none;
+        }
+        .status {
+            position: fixed;
+            top: 16px;
+            right: 16px;
+            font-family: monospace;
+            font-size: 11px;
+            color: #333;
+            text-align: right;
+            user-select: none;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+    <div class="status" id="status"></div>
+    <div class="hint">click seed &middot; move f/k &middot; p palette &middot; e engine &middot; r reset &middot; space pause</div>
+    <script type="module" src="index.js"></script>
+</body>
+</html>
